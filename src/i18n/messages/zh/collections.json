@@ -25,7 +25,7 @@
         "text": ""
       },
       {
-        "company": "腾讯",
+        "company": "新加坡国立大学（NUS）",
         "href": "https://kaiwang960112.github.io/",
         "title": "远程科研",
         "description": "在王锴博士指导下研究机器人策略的参数生成。",
@@ -269,7 +269,7 @@
   },
   "home": {
     "role": "数学专业大三本科生 · 具身智能",
-    "about": "我目前在北京大学深圳研究生院[袁粒老师](https://yuanli2333.github.io/)课题组实习，并在腾讯[王锴博士](https://kaiwang960112.github.io/)的指导下开展研究。此前，我在上海交大 [MINT 实验室](https://mint-sjtu.github.io/)和港大 [Taku Komura 教授](https://i.cs.hku.hk/~taku/)团队担任科研助理。\n\n我的研究兴趣主要集中在**具身智能**，尤其是一个机器人策略如何不断扩展到新的任务和本体。在 [MorphAct](https://mint-sjtu.github.io/MorphAct.io/) 中，我们发现不同操作会在共享参数上产生相互冲突的更新，于是让策略根据当前情境为感知与动作模块生成参数；在 [Evo-Depth](https://arxiv.org/abs/2605.14950)（NeurIPS 2026）中，我们从 RGB 中提取隐式深度，增强 VLA 的空间感知；在港大，我做跨本体的动作重定向，把人—物交互转换为灵巧手和机械臂可执行的动作。",
+    "about": "我目前在北京大学深圳研究生院[袁粒老师](https://yuanli2333.github.io/)课题组实习，并在新加坡国立大学（NUS）[王锴博士](https://kaiwang960112.github.io/)的指导下开展研究。此前，我在上海交大 [MINT 实验室](https://mint-sjtu.github.io/)和港大 [Taku Komura 教授](https://i.cs.hku.hk/~taku/)团队担任科研助理。\n\n我的研究兴趣主要集中在**具身智能**，尤其是一个机器人策略如何不断扩展到新的任务和本体。在 [MorphAct](https://mint-sjtu.github.io/MorphAct.io/) 中，我们发现不同操作会在共享参数上产生相互冲突的更新，于是让策略根据当前情境为感知与动作模块生成参数；在 [Evo-Depth](https://arxiv.org/abs/2605.14950)（NeurIPS 2026）中，我们从 RGB 中提取隐式深度，增强 VLA 的空间感知；在港大，我做跨本体的动作重定向，把人—物交互转换为灵巧手和机械臂可执行的动作。",
     "seeking": "正在申请 2028 年入学的研究型硕士 / 博士项目，欢迎联系。",
     "email": "liujiting616@gmail.com",
     "cvLabel": "简历",

@@ -25,7 +25,7 @@
         "text": ""
       },
       {
-        "company": "Tencent",
+        "company": "National University of Singapore (NUS)",
         "href": "https://kaiwang960112.github.io/",
         "title": "Remote research",
         "description": "Research on parameter generation for robot policies, mentored by Dr. Kai Wang.",
@@ -269,7 +269,7 @@
   },
   "home": {
     "role": "Third-year undergraduate in Mathematics · Embodied AI",
-    "about": "I am currently a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School, and am mentored by [Dr. Kai Wang](https://kaiwang960112.github.io/) at Tencent. Previously, I was a research assistant at the [MINT Lab](https://mint-sjtu.github.io/) at SJTU and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group at HKU.\n\nMy research interests lie in **embodied AI**, particularly how a single robot policy can keep extending to new tasks and embodiments. In [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), we found that different manipulation skills pull shared parameters in conflicting directions, so we let the policy generate parameters for its perception and action modules from the current context. In [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), we extract implicit depth from RGB to give a VLA better spatial perception. At HKU, I worked on cross-embodiment action retargeting, turning human–object interactions into executable motions for dexterous hands and robot arms.",
+    "about": "I am currently a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School, and am mentored by [Dr. Kai Wang](https://kaiwang960112.github.io/) at the National University of Singapore (NUS). Previously, I was a research assistant at the [MINT Lab](https://mint-sjtu.github.io/) at SJTU and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group at HKU.\n\nMy research interests lie in **embodied AI**, particularly how a single robot policy can keep extending to new tasks and embodiments. In [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), we found that different manipulation skills pull shared parameters in conflicting directions, so we let the policy generate parameters for its perception and action modules from the current context. In [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), we extract implicit depth from RGB to give a VLA better spatial perception. At HKU, I worked on cross-embodiment action retargeting, turning human–object interactions into executable motions for dexterous hands and robot arms.",
     "seeking": "I am applying for research master's and PhD programs starting in 2028. Feel free to get in touch.",
     "email": "liujiting616@gmail.com",
     "cvLabel": "CV",
