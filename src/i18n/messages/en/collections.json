@@ -25,17 +25,6 @@
         "text": ""
       },
       {
-        "company": "National University of Singapore (NUS)",
-        "href": "https://kaiwang960112.github.io/",
-        "title": "Remote research",
-        "description": "Research on parameter generation for robot policies, mentored by Dr. Kai Wang.",
-        "dates": "2026 – Present",
-        "current": true,
-        "lab": "",
-        "people": "Mentor: [Dr. Kai Wang](https://kaiwang960112.github.io/)",
-        "text": "Parameter generation for robot policies (**MorphAct**, co-first author)."
-      },
-      {
         "company": "The University of Hong Kong",
         "href": "https://hku-cg.github.io/mirod-lab/",
         "title": "Research Assistant",
@@ -55,7 +44,7 @@
         "current": false,
         "lab": "[MINT Lab](https://mint-sjtu.github.io/) · [Prof. Bo Zhao](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/zhaobo)'s group",
         "people": "Mentors: [Prof. Gen Li](https://www.genli.top/), [Tao Lin](https://dorayakilin.github.io/), [Yuxin Du](https://yuxin-du-lab.github.io/)",
-        "text": "**Evo-Depth** (co-first, NeurIPS 2026) and **MorphAct** (co-first); contributed to Evo-0, Evo-1 (CVPR 2026), Focusable Monocular Depth Estimation (NeurIPS 2026) and LA4VLA."
+        "text": "Co-first author of **Evo-Depth** (NeurIPS 2026) and [**MorphAct**](https://mint-sjtu.github.io/MorphAct.io/), which generates robot policy parameters from the current scene and task. Contributed to Evo-0, Evo-1 (CVPR 2026), Focusable Monocular Depth Estimation (NeurIPS 2026) and LA4VLA."
       }
     ]
   },
@@ -269,7 +258,7 @@
   },
   "home": {
     "role": "Third-year undergraduate in Mathematics · Embodied AI",
-    "about": "I am currently a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School, and am mentored by [Dr. Kai Wang](https://kaiwang960112.github.io/) at the National University of Singapore (NUS). Previously, I was a research assistant at the [MINT Lab](https://mint-sjtu.github.io/) at SJTU and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group at HKU.\n\nMy research interests lie in **embodied AI**, particularly how a single robot policy can keep extending to new tasks and embodiments. In [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), we found that different manipulation skills pull shared parameters in conflicting directions, so we let the policy generate parameters for its perception and action modules from the current context. In [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), we extract implicit depth from RGB to give a VLA better spatial perception. At HKU, I worked on cross-embodiment action retargeting, turning human–object interactions into executable motions for dexterous hands and robot arms.",
+    "about": "I am currently a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School. Previously, I was a research assistant at the [MINT Lab](https://mint-sjtu.github.io/) at SJTU and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group at HKU.\n\nMy research interests lie in **embodied AI**, particularly how a single robot policy can keep extending to new tasks and embodiments. In [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), we found that different manipulation skills pull shared parameters in conflicting directions, so we let the policy generate parameters for its perception and action modules from the current context. In [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), we extract implicit depth from RGB to give a VLA better spatial perception. At HKU, I worked on cross-embodiment action retargeting, turning human–object interactions into executable motions for dexterous hands and robot arms.",
     "seeking": "I am applying for research master's and PhD programs starting in 2028. Feel free to get in touch.",
     "email": "liujiting616@gmail.com",
     "cvLabel": "CV",
