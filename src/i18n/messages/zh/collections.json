@@ -14,15 +14,15 @@
   "work": {
     "items": [
       {
-        "company": "北京大学深圳研究生院",
+        "company": "北京大学",
         "href": "https://yuanli2333.github.io/",
         "title": "科研实习生",
-        "description": "袁粒老师课题组科研实习。",
+        "description": "在袁粒老师课题组从事具身智能研究。",
         "dates": "2026.11 – 至今",
         "current": true,
         "lab": "[袁粒老师](https://yuanli2333.github.io/)课题组",
         "people": "",
-        "text": ""
+        "text": "从事具身智能研究。"
       },
       {
         "company": "香港大学",
@@ -33,7 +33,7 @@
         "current": false,
         "lab": "[Miro Dynamics–HKU CGVU 联合实验室](https://hku-cg.github.io/mirod-lab/) · [Taku Komura 教授](https://i.cs.hku.hk/~taku/)课题组",
         "people": "指导：[廖周应成](https://zycliao.com/)、[王文佳博士](https://wenjiawang0312.github.io/)",
-        "text": "跨本体动作重定向：把人—物交互转换为灵巧手与机械臂可执行的动作与训练数据。"
+        "text": "我用一个共享的 PPO 策略跟踪动作库中的灵巧手动作，还为机械臂生成了操作轨迹。\n\n[CDS 暑期科研实习结题证明](/certificates/hku-summer-research-2026.pdf)"
       },
       {
         "company": "上海交通大学",
@@ -44,7 +44,7 @@
         "current": false,
         "lab": "[MINT 实验室](https://mint-sjtu.github.io/) · [赵波老师](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/zhaobo)课题组",
         "people": "指导：[李根教授](https://www.genli.top/)、[林涛](https://dorayakilin.github.io/)、[杜雨新](https://yuxin-du-lab.github.io/)",
-        "text": "共同一作完成 **Evo-Depth**（NeurIPS 2026）和 [**MorphAct**](https://mint-sjtu.github.io/MorphAct.io/)（根据当前场景和任务生成机器人策略参数）。参与 Evo-0、Evo-1（CVPR 2026）、Focusable Monocular Depth Estimation（NeurIPS 2026）和 LA4VLA。"
+        "text": "我研究机器人操作中的空间感知与策略适应，也曾得到新加坡国立大学[王锴博士](https://kaiwang960112.github.io/)的指导。"
       }
     ]
   },
@@ -58,9 +58,7 @@
     "items": []
   },
   "skills": [],
-  "reviewerConferences": [
-    "NeurIPS 2026 · 受邀审稿人"
-  ],
+  "reviewerConferences": ["NeurIPS 2026 · 受邀审稿人"],
   "reviewerJournals": [],
   "social": {
     "GitHub": {
@@ -257,56 +255,82 @@
     }
   },
   "home": {
-    "role": "数学专业大三本科生 · 具身智能",
-    "about": "我目前在北京大学深圳研究生院[袁粒老师](https://yuanli2333.github.io/)课题组实习。此前，我在上海交大 [MINT 实验室](https://mint-sjtu.github.io/)和港大 [Taku Komura 教授](https://i.cs.hku.hk/~taku/)团队担任科研助理。\n\n我的研究兴趣主要集中在**具身智能**，尤其是一个机器人策略如何不断扩展到新的任务和本体。在 [MorphAct](https://mint-sjtu.github.io/MorphAct.io/) 中，我们发现不同操作会在共享参数上产生相互冲突的更新，于是让策略根据当前情境为感知与动作模块生成参数；在 [Evo-Depth](https://arxiv.org/abs/2605.14950)（NeurIPS 2026）中，我们从 RGB 中提取隐式深度，增强 VLA 的空间感知；在港大，我做跨本体的动作重定向，把人—物交互转换为灵巧手和机械臂可执行的动作。",
-    "seeking": "正在申请 2028 年入学的研究型硕士 / 博士项目，欢迎联系。",
+    "interestsLabel": "研究兴趣",
+    "about": "我是数学专业大三本科生，目前在北京大学[袁粒老师](https://yuanli2333.github.io/)课题组实习。此前，我曾在上海交通大学 [MINT 实验室](https://mint-sjtu.github.io/)和香港大学 [Taku Komura 教授](https://i.cs.hku.hk/~taku/)课题组担任科研助理。",
+    "researchStatement": "我希望通过构建智能系统来理解智能。在我看来，交互是学习的基础。无论是阅读一本书、与他人交流，还是亲手验证一个猜想，我们都在通过交互学习。目前，我关注智能体如何从交互中获得经验，以及如何在新的情境中运用这些经验。",
+    "authorship": "我是 [Evo-Depth](#evo-depth)（NeurIPS 2026）和 [MorphAct](#morphact)（ICLR 2027）的共同第一作者。",
+    "seeking": "我正在寻找 2028 年入学的研究型硕士和博士机会，欢迎联系。",
     "email": "liujiting616@gmail.com",
     "cvLabel": "简历",
     "cvHref": "/resume.pdf",
     "titles": {
+      "research": "代表性工作",
       "news": "动态",
-      "publications": "论文",
+      "publications": "其他论文",
       "experience": "经历",
       "education": "教育",
       "service": "学术服务"
     },
     "pubNote": "* 共同一作",
-    "scholarLabel": "Google Scholar 完整列表",
-    "otherPubsTitle": "参与的工作",
-    "contributionLabel": "我的工作：",
-    "currentLabel": "进行中",
+    "scholarLabel": "Google Scholar",
+    "citationCount": "被引 {count, number} 次",
+    "citationsAsOf": "截至 {date}",
     "news": [
       {
+        "date": "2026.12",
+        "text": "ICLR 2027 录用了我们的两篇论文 [MorphAct](https://arxiv.org/abs/2610.20019) 和 [LA4VLA](https://arxiv.org/abs/2606.27295)。"
+      },
+      {
         "date": "2026.11",
-        "text": "加入北京大学深圳研究生院[袁粒老师](https://yuanli2333.github.io/)课题组，开始科研实习。"
+        "text": "港大 CGVU 实验室公开了 [MiroCap](https://hku-cg.github.io/publication/mirocap-2026/) 的项目简介，展示如何把人的操作示范转化为机器人训练数据。"
+      },
+      {
+        "date": "2026.11",
+        "text": "加入北京大学[袁粒教授](https://yuanli2333.github.io/)课题组，开始科研实习。"
       },
       {
         "date": "2026.10",
-        "text": "[MorphAct](https://arxiv.org/abs/2610.20019) 发布于 arXiv，投稿 ICLR 2027。"
+        "text": "我们在 arXiv 上发布了 [MorphAct](https://arxiv.org/abs/2610.20019) 的预印本。"
       },
       {
         "date": "2026.09",
         "text": "[Evo-Depth](https://arxiv.org/abs/2605.14950)（共一）与 [Focusable Monocular Depth Estimation](https://arxiv.org/abs/2605.11756) 被 NeurIPS 2026 录用。"
-      },
-      {
-        "date": "2026.09",
-        "text": "完成港大计算与数据科学学院暑期科研实习项目（[结题证明](/certificates/hku-summer-research-2026.pdf)）。"
-      },
-      {
-        "date": "2026.06",
-        "text": "[Evo-1](https://arxiv.org/abs/2511.04555) 被 CVPR 2026 录用。"
       }
     ],
     "publications": [
       {
+        "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model",
+        "href": "https://arxiv.org/abs/2605.14950",
+        "authors": "Tao Lin\\*, Yuxin Du\\*, **Jiting Liu**\\*, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, Kai Ye, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao",
+        "venue": "NeurIPS 2026",
+        "image": "/research/evo-depth-overview.webp",
+        "imageAlt": "Evo-Depth 模型架构与三阶段渐进对齐训练策略。",
+        "summary": "我提出用 FiLM 将 RGB 图像中的深度信息注入视觉语言动作模型，负责模型设计、实现与主要实验。三项真机任务共 60 次试验，Evo-Depth **成功 54 次（90%）**，π0 成功 40 次。",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.14950"
+          },
+          {
+            "label": "代码",
+            "href": "https://github.com/MINT-SJTU/Evo-Depth"
+          },
+          {
+            "label": "模型结构",
+            "href": "/research/evo-depth-overview.webp"
+          }
+        ],
+        "id": "evo-depth",
+        "results": "Evo-Depth 在 Meta-World、LIBERO 和 LIBERO-Plus 上的成功率分别为 84.4%、95.4% 和 69.6%，推理时无需深度相机。"
+      },
+      {
         "title": "MorphAct: Robot Policies Morphing with the Worlds They Act In",
         "href": "https://arxiv.org/abs/2610.20019",
         "authors": "Ziyan Liu\\*, **Jiting Liu**\\*, Weihong Zhong\\*, Wenda Yu, Yeqiu Chen, Jason Li, Xiaojiang Peng, Shuyuan Hu, Kai Wang, Bo Zhao",
-        "venue": "ICLR 2027 在投",
-        "image": "/research/morphact-teaser.png",
-        "imageAlt": "MorphAct 示意图：策略根据交互情境生成感知与动作模块的参数。",
-        "summary": "在 RoboCasa365 的 65 个原子任务上，每次参数更新会让 22–46 个其他任务的损失上升。MorphAct 用两个耦合的生成器，根据当前视觉、语言与机器人状态为 VLM 和动作模块生成低秩更新。",
-        "contribution": "开发参数生成模块，并迁移到 X-VLA、π0、π0.5 上：Meta-World 成功率分别提升 7.57、16.30、15.72 个百分点。",
+        "venue": "ICLR 2027",
+        "image": "/research/morphact-method.png",
+        "imageAlt": "MorphAct 根据当前交互为感知与动作模块生成相互关联的参数更新。",
+        "summary": "不同操作技能可能需要沿相反的方向更新同一组参数。我开发了参数生成模块，让策略根据当前画面、指令和机器人状态调整感知与动作模块。三种策略在 Meta-World 上的成功率提高了 **7.57 至 16.30 个百分点**。",
         "links": [
           {
             "label": "arXiv",
@@ -320,30 +344,52 @@
             "label": "项目页",
             "href": "https://mint-sjtu.github.io/MorphAct.io/"
           }
-        ]
+        ],
+        "id": "morphact",
+        "results": "在 RoboCasa365 的 65 个任务上，为一个任务更新参数会使另外 22 至 46 个任务的损失上升。在 Meta-World 上，X-VLA、π0 和 π0.5 的成功率分别提高了 7.57、16.30 和 15.72 个百分点。"
       },
       {
-        "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model",
-        "href": "https://arxiv.org/abs/2605.14950",
-        "authors": "Tao Lin\\*, Yuxin Du\\*, **Jiting Liu**\\*, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, Kai Ye, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao",
-        "venue": "NeurIPS 2026",
-        "image": "/research/evo-depth-overview.webp",
-        "imageAlt": "Evo-Depth 模型架构：隐式深度编码、空间增强与动作预测。",
-        "summary": "不需要深度相机：从 RGB 中提取隐式深度特征，用 FiLM 注入视觉—语言表征。Meta-World 84.4%（Evo-1 为 80.6%），LIBERO 95.4%，LIBERO-Plus 69.6%（π0-FAST 为 53.6%）。",
-        "contribution": "提出 FiLM 式深度注入，负责模型设计、代码实现与主要实验。",
+        "id": "mirocap",
+        "title": "MiroCap: Multi-view Human Interaction Reconstruction for Robot Loco-Manipulation Learning",
+        "href": "https://hku-cg.github.io/publication/mirocap-2026/",
+        "authors": "Zhouyingcheng Liao\\*, Kaiyang Ji\\*, Boran Wang\\*, **Jiting Liu**\\*, Zhen Yuan, Jun Ma, Yuyang Yang, Ruize Yang, Zijing Yang, Jianwei Feng, Yifan Wu, Huaijin Pi, Taku Komura, Wenjia Wang",
+        "venue": "技术报告 2026",
+        "image": "/research/mirocap.png",
+        "imageAlt": "MiroCap 从多视角视频中重建人拿放杯子的动作，并迁移到人形机器人、灵巧手和机械臂上。",
+        "summary": "MiroCap 通过多视角视频重建人与物体的交互过程。我负责把重建的动作转化为**灵巧手和机械臂**可执行的轨迹与训练数据。",
         "links": [
           {
-            "label": "arXiv",
-            "href": "https://arxiv.org/abs/2605.14950"
-          },
-          {
-            "label": "代码",
-            "href": "https://github.com/MINT-SJTU/Evo-Depth"
+            "label": "港大项目页",
+            "href": "https://hku-cg.github.io/publication/mirocap-2026/"
           }
         ]
       }
     ],
     "otherPubs": [
+      {
+        "title": "LA4VLA: Learning to Act without Seeing via Language-Action Pretraining",
+        "href": "https://arxiv.org/abs/2606.27295",
+        "authors": "Tao Lin, Yuxin Du, Yiran Mao, Zewei Ye, Yilei Zhong, Bing Cheng, Yiming Wang, **Jiting Liu**, Yang Tian, Junchi Yan, Feiran Wu, Zenan Meng, Hu Wei, Yuqian Fu, Gen Li, Bo Zhao",
+        "venue": "ICLR 2027",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2606.27295"
+          }
+        ]
+      },
+      {
+        "title": "Focusable Monocular Depth Estimation",
+        "href": "https://arxiv.org/abs/2605.11756",
+        "authors": "Yuxin Du, Tao Lin, Zile Zhong, Runting Li, Xiyao Chen, **Jiting Liu**, Chenglin Liu, Ying-Cong Chen, Yuqian Fu, Bo Zhao",
+        "venue": "NeurIPS 2026",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.11756"
+          }
+        ]
+      },
       {
         "title": "Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment",
         "href": "https://arxiv.org/abs/2511.04555",
@@ -361,14 +407,14 @@
         ]
       },
       {
-        "title": "Focusable Monocular Depth Estimation",
-        "href": "https://arxiv.org/abs/2605.11756",
-        "authors": "Yuxin Du, Tao Lin, Zile Zhong, Runting Li, Xiyao Chen, **Jiting Liu**, Chenglin Liu, Ying-Cong Chen, Yuqian Fu, Bo Zhao",
-        "venue": "NeurIPS 2026",
+        "title": "Evo-0: Vision-Language-Action Model with Implicit Spatial Understanding",
+        "href": "https://arxiv.org/abs/2507.00416",
+        "authors": "Tao Lin, Gen Li, Yilei Zhong, Yanwen Zou, Yuxin Du, **Jiting Liu**, Encheng Gu, Bo Zhao",
+        "venue": "arXiv 2025",
         "links": [
           {
             "label": "arXiv",
-            "href": "https://arxiv.org/abs/2605.11756"
+            "href": "https://arxiv.org/abs/2507.00416"
           }
         ]
       }
@@ -383,11 +429,20 @@
     "service": [
       {
         "text": "NeurIPS 2026 审稿人"
-      },
-      {
-        "text": "港大计算与数据科学学院 2026 暑期科研实习（结题证明）",
-        "href": "/certificates/hku-summer-research-2026.pdf"
       }
-    ]
+    ],
+    "researchNav": "研究",
+    "publicationsNav": "论文",
+    "roleNote": "均为共同第一作者",
+    "currentLabel": "当前",
+    "authorsLabel": "作者",
+    "resultsLabel": "更多结果与作者",
+    "robotResults": {
+      "caption": "真机成功率 · 每项任务 20 次",
+      "model": "模型",
+      "orange": "放橙子",
+      "tennis": "放网球",
+      "cup": "叠杯子"
+    }
   }
 }

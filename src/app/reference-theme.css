@@ -1,54 +1,68 @@
 /* Site tokens. Layout originally adapted from https://linb203.github.io/
    (MIT, attribution in LICENSES/linb203-homepage.txt). */
 :root {
-  --ref-bg: #fafaf8;
+  --ref-bg: #fcfcfa;
   --ref-surface: #ffffff;
-  --ref-surface-2: #f1f1ed;
-  --ref-field: #e7e7e1;
-  --ref-ink: #16181c;
+  --ref-surface-2: #f4f4f0;
+  --ref-field: #eaeae4;
+  --ref-ink: #14181f;
   --ref-on-ink: #ffffff;
   --ref-text: var(--ref-ink);
-  --ref-text-soft: #3b4049;
-  --ref-muted: #676d78;
-  --ref-accent: #1a5aa0;
-  --ref-accent-2: #134680;
-  --ref-accent-rgb: 26, 90, 160;
-  --ref-accent-soft: rgba(var(--ref-accent-rgb), 0.08);
+  --ref-text-soft: #434b57;
+  --ref-muted: #6f7785;
+  --ref-accent: #1f548c;
+  --ref-accent-2: #163e6a;
+  --ref-accent-rgb: 31, 84, 140;
+  --ref-accent-soft: rgba(var(--ref-accent-rgb), 0.065);
+  --ref-accent-border: rgba(var(--ref-accent-rgb), 0.18);
   --ref-accent-ring: rgba(var(--ref-accent-rgb), 0.24);
   --ref-gold: var(--ref-accent);
-  --ref-border: transparent;
-  --ref-border-strong: transparent;
-  --ref-nav-bg: var(--ref-bg);
-  --ref-shadow-sm: none;
-  --ref-shadow-md: none;
-  --ref-shadow-lg: none;
+  --ref-border: rgba(20, 24, 31, 0.09);
+  --ref-border-strong: rgba(20, 24, 31, 0.16);
+  --ref-nav-bg: rgba(252, 252, 250, 0.94);
+  --ref-shadow-sm:
+    0 1px 2px rgba(20, 24, 31, 0.04), 0 1px 3px rgba(20, 24, 31, 0.03);
+  --ref-shadow-md:
+    0 10px 26px -12px rgba(20, 24, 31, 0.14),
+    0 2px 6px -2px rgba(20, 24, 31, 0.05);
+  --ref-shadow-lg: 0 18px 40px -16px rgba(20, 24, 31, 0.18);
+  --ref-radius-sm: 6px;
+  --ref-radius-md: 10px;
+  --ref-radius-lg: 14px;
   --type-display:
     var(--font-display), "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
     sans-serif;
   --type-reading: var(--type-display);
-  --size-small: 14px;
-  --size-body: 16px;
-  --size-lead: 17px;
-  --size-heading: 24px;
-  --size-display: 40px;
-  --page-gutter: clamp(16px, 4vw, 40px);
-  --page-width: 1040px;
-  --section-gap: 88px;
+  --size-small: 13.5px;
+  --size-body: 15px;
+  --size-lead: 15.5px;
+  --size-heading: 21px;
+  --size-display: 38px;
+  --page-gutter: clamp(18px, 4vw, 40px);
+  --page-width: 1000px;
+  --section-gap: 64px;
 }
 .dark {
-  --ref-bg: #111315;
-  --ref-surface: #181b1f;
-  --ref-surface-2: #1b1e23;
-  --ref-field: #252930;
-  --ref-ink: #e9eaed;
-  --ref-on-ink: #111315;
-  --ref-text-soft: #c4c8cf;
-  --ref-muted: #949aa5;
-  --ref-accent: #8db8ee;
-  --ref-accent-2: #b5d1f5;
-  --ref-accent-rgb: 141, 184, 238;
-  --ref-accent-soft: rgba(var(--ref-accent-rgb), 0.12);
-  --ref-accent-ring: rgba(var(--ref-accent-rgb), 0.3);
+  --ref-bg: #101216;
+  --ref-surface: #161920;
+  --ref-surface-2: #1c2028;
+  --ref-field: #252a34;
+  --ref-ink: #eef0f4;
+  --ref-on-ink: #101216;
+  --ref-text-soft: #b6bdc8;
+  --ref-muted: #838c9a;
+  --ref-accent: #7cb0e8;
+  --ref-accent-2: #a5caf3;
+  --ref-accent-rgb: 124, 176, 232;
+  --ref-accent-soft: rgba(var(--ref-accent-rgb), 0.11);
+  --ref-accent-border: rgba(var(--ref-accent-rgb), 0.24);
+  --ref-accent-ring: rgba(var(--ref-accent-rgb), 0.32);
+  --ref-border: rgba(238, 240, 244, 0.1);
+  --ref-border-strong: rgba(238, 240, 244, 0.18);
+  --ref-nav-bg: rgba(16, 18, 22, 0.94);
+  --ref-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --ref-shadow-md: 0 10px 28px -10px rgba(0, 0, 0, 0.52);
+  --ref-shadow-lg: 0 18px 42px -14px rgba(0, 0, 0, 0.6);
 }
 body {
   background-color: var(--ref-bg);
@@ -57,8 +71,8 @@ body {
 }
 @media (max-width: 700px) {
   :root {
-    --size-display: 32px;
-    --size-heading: 22px;
-    --section-gap: 64px;
+    --size-display: 30px;
+    --size-heading: 20px;
+    --section-gap: 48px;
   }
 }

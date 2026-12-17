@@ -1,17 +1,17 @@
 /** Dated Google Scholar metrics and verified GitHub repository star counts. */
 export const researchImpact = {
-  verifiedAt: "2026-11-17",
+  repositoriesVerifiedAt: "2026-12-12",
   citations: {
-    count: 170,
-    asOf: "2026-11-17",
+    count: 212,
+    asOf: "2026-12-18",
     hIndex: 4,
     i10Index: 4,
     source: "https://scholar.google.com/citations?user=GVENiysAAAAJ&hl=en",
   },
   repositories: [
     { href: "https://github.com/MINT-SJTU/MorphAct", stars: 42 },
-    { href: "https://github.com/MINT-SJTU/Evo-Depth", stars: 74 },
-    { href: "https://github.com/MINT-SJTU/Evo-1", stars: 379 },
+    { href: "https://github.com/MINT-SJTU/Evo-Depth", stars: 75 },
+    { href: "https://github.com/MINT-SJTU/Evo-1", stars: 384 },
   ],
 } as const;
 

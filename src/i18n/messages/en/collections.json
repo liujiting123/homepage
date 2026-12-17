@@ -14,15 +14,15 @@
   "work": {
     "items": [
       {
-        "company": "Peking University Shenzhen Graduate School",
+        "company": "Peking University",
         "href": "https://yuanli2333.github.io/",
         "title": "Research Intern",
-        "description": "Research intern in Prof. Li Yuan's group.",
+        "description": "Embodied AI research in Prof. Li Yuan’s group.",
         "dates": "Nov 2026 – Present",
         "current": true,
         "lab": "[Prof. Li Yuan](https://yuanli2333.github.io/)'s group",
         "people": "",
-        "text": ""
+        "text": "I work on embodied AI."
       },
       {
         "company": "The University of Hong Kong",
@@ -33,7 +33,7 @@
         "current": false,
         "lab": "[Miro Dynamics–HKU CGVU Joint Lab](https://hku-cg.github.io/mirod-lab/) · [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group",
         "people": "Mentors: [Zhouyingcheng Liao](https://zycliao.com/), [Dr. Wenjia Wang](https://wenjiawang0312.github.io/)",
-        "text": "Cross-embodiment action retargeting: turning human–object interactions into executable motions and training data for dexterous hands and robot arms."
+        "text": "I trained a single PPO policy to track a library of hand motions. I also generated manipulation trajectories for a robot arm.\n\n[CDS summer research internship certificate](/certificates/hku-summer-research-2026.pdf)"
       },
       {
         "company": "Shanghai Jiao Tong University",
@@ -44,7 +44,7 @@
         "current": false,
         "lab": "[MINT Lab](https://mint-sjtu.github.io/) · [Prof. Bo Zhao](https://soai.sjtu.edu.cn/cn/facultydetails/zzjs/zhaobo)'s group",
         "people": "Mentors: [Prof. Gen Li](https://www.genli.top/), [Tao Lin](https://dorayakilin.github.io/), [Yuxin Du](https://yuxin-du-lab.github.io/)",
-        "text": "Co-first author of **Evo-Depth** (NeurIPS 2026) and [**MorphAct**](https://mint-sjtu.github.io/MorphAct.io/), which generates robot policy parameters from the current scene and task. Contributed to Evo-0, Evo-1 (CVPR 2026), Focusable Monocular Depth Estimation (NeurIPS 2026) and LA4VLA."
+        "text": "I studied spatial perception and policy adaptation in robot manipulation. I also received guidance from [Dr. Kai Wang](https://kaiwang960112.github.io/) at the National University of Singapore."
       }
     ]
   },
@@ -58,9 +58,7 @@
     "items": []
   },
   "skills": [],
-  "reviewerConferences": [
-    "NeurIPS 2026 · Invited reviewer"
-  ],
+  "reviewerConferences": ["NeurIPS 2026 · Invited reviewer"],
   "reviewerJournals": [],
   "social": {
     "GitHub": {
@@ -73,7 +71,7 @@
     },
     "GoogleScholar": {
       "name": "Google Scholar",
-      "url": "https://scholar.google.com/citations?user=GVENiysAAAAJ&hl=zh-CN",
+      "url": "https://scholar.google.com/citations?user=GVENiysAAAAJ&hl=en",
       "icon": "googlescholar",
       "navbar": false,
       "content": true,
@@ -257,56 +255,82 @@
     }
   },
   "home": {
-    "role": "Third-year undergraduate in Mathematics · Embodied AI",
-    "about": "I am currently a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School. Previously, I was a research assistant at the [MINT Lab](https://mint-sjtu.github.io/) at SJTU and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)'s group at HKU.\n\nMy research interests lie in **embodied AI**, particularly how a single robot policy can keep extending to new tasks and embodiments. In [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), we found that different manipulation skills pull shared parameters in conflicting directions, so we let the policy generate parameters for its perception and action modules from the current context. In [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), we extract implicit depth from RGB to give a VLA better spatial perception. At HKU, I worked on cross-embodiment action retargeting, turning human–object interactions into executable motions for dexterous hands and robot arms.",
-    "seeking": "I am applying for research master's and PhD programs starting in 2028. Feel free to get in touch.",
+    "interestsLabel": "Research Interests",
+    "about": "I’m a third-year mathematics undergraduate and a research intern in [Prof. Li Yuan](https://yuanli2333.github.io/)’s group at Peking University. Previously, I was a research assistant at Shanghai Jiao Tong University’s [MINT Lab](https://mint-sjtu.github.io/) and in [Prof. Taku Komura](https://i.cs.hku.hk/~taku/)’s group at the University of Hong Kong.",
+    "researchStatement": "I want to understand intelligence by building it. I see interaction as fundamental to learning, whether we are engaging with ideas in a book, talking to others, or testing our own hypotheses. My current research explores how agents turn interactions into experience and draw on that experience in new situations.",
+    "authorship": "I am a co-first author of [Evo-Depth](#evo-depth) (NeurIPS 2026) and [MorphAct](#morphact) (ICLR 2027).",
+    "seeking": "I’m looking for research master’s and PhD opportunities starting in 2028.",
     "email": "liujiting616@gmail.com",
     "cvLabel": "CV",
     "cvHref": "/resume-en.pdf",
     "titles": {
+      "research": "Selected Research",
       "news": "News",
-      "publications": "Publications",
+      "publications": "Other Publications",
       "experience": "Experience",
       "education": "Education",
       "service": "Service"
     },
     "pubNote": "* Equal contribution",
-    "scholarLabel": "Full list on Google Scholar",
-    "otherPubsTitle": "Other contributions",
-    "contributionLabel": "My part: ",
-    "currentLabel": "Current",
+    "scholarLabel": "Google Scholar",
+    "citationCount": "{count, number} citations",
+    "citationsAsOf": "As of {date}",
     "news": [
       {
+        "date": "2026.12",
+        "text": "Two of our papers, [MorphAct](https://arxiv.org/abs/2610.20019) and [LA4VLA](https://arxiv.org/abs/2606.27295), were accepted at ICLR 2027."
+      },
+      {
         "date": "2026.11",
-        "text": "Joined [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University Shenzhen Graduate School as a research intern."
+        "text": "HKU’s CGVU Lab posted a [preview of MiroCap](https://hku-cg.github.io/publication/mirocap-2026/), our work on learning manipulation from human demonstrations."
+      },
+      {
+        "date": "2026.11",
+        "text": "Joined [Prof. Li Yuan](https://yuanli2333.github.io/)'s group at Peking University as a research intern."
       },
       {
         "date": "2026.10",
-        "text": "[MorphAct](https://arxiv.org/abs/2610.20019) is on arXiv and under review at ICLR 2027."
+        "text": "We posted the [MorphAct](https://arxiv.org/abs/2610.20019) preprint on arXiv."
       },
       {
         "date": "2026.09",
         "text": "[Evo-Depth](https://arxiv.org/abs/2605.14950) (co-first author) and [Focusable Monocular Depth Estimation](https://arxiv.org/abs/2605.11756) accepted to NeurIPS 2026."
-      },
-      {
-        "date": "2026.09",
-        "text": "Completed the HKU CDS Summer Research Internship Programme ([certificate](/certificates/hku-summer-research-2026.pdf))."
-      },
-      {
-        "date": "2026.06",
-        "text": "[Evo-1](https://arxiv.org/abs/2511.04555) accepted to CVPR 2026."
       }
     ],
     "publications": [
       {
+        "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model",
+        "href": "https://arxiv.org/abs/2605.14950",
+        "authors": "Tao Lin\\*, Yuxin Du\\*, **Jiting Liu**\\*, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, Kai Ye, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao",
+        "venue": "NeurIPS 2026",
+        "image": "/research/evo-depth-overview.webp",
+        "imageAlt": "Evo-Depth architecture and three-stage progressive alignment training strategy.",
+        "summary": "I proposed using FiLM to inject depth cues from RGB images into a VLA and led the model design and experiments. On three real-world tasks, Evo-Depth succeeded in **54 of 60 trials (90%)**, compared with 40 for π0.",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.14950"
+          },
+          {
+            "label": "Code",
+            "href": "https://github.com/MINT-SJTU/Evo-Depth"
+          },
+          {
+            "label": "Architecture",
+            "href": "/research/evo-depth-overview.webp"
+          }
+        ],
+        "id": "evo-depth",
+        "results": "Evo-Depth achieved 84.4% on Meta-World, 95.4% on LIBERO and 69.6% on LIBERO-Plus. The model needs no depth camera."
+      },
+      {
         "title": "MorphAct: Robot Policies Morphing with the Worlds They Act In",
         "href": "https://arxiv.org/abs/2610.20019",
         "authors": "Ziyan Liu\\*, **Jiting Liu**\\*, Weihong Zhong\\*, Wenda Yu, Yeqiu Chen, Jason Li, Xiaojiang Peng, Shuyuan Hu, Kai Wang, Bo Zhao",
-        "venue": "ICLR 2027 (under review)",
-        "image": "/research/morphact-teaser.png",
-        "imageAlt": "MorphAct teaser: the policy generates parameters for its perception and action modules from the interaction context.",
-        "summary": "On 65 RoboCasa365 atomic tasks, each parameter update raises the loss of 22–46 other tasks. MorphAct uses two coupled generators that produce low-rank updates for the VLM and the action module from the current observation, instruction and robot state.",
-        "contribution": "Built the parameter-generation module and ported it to X-VLA, π0 and π0.5: Meta-World success rises by 7.57, 16.30 and 15.72 points.",
+        "venue": "ICLR 2027",
+        "image": "/research/morphact-method.png",
+        "imageAlt": "MorphAct generates coupled parameter updates for perception and action from the current interaction.",
+        "summary": "Different skills can push shared parameters in opposite directions. I built generators that adapt perception and action to the current scene, instruction and robot state. Across three policies, Meta-World success rates rose by **7.57 to 16.30 percentage points**.",
         "links": [
           {
             "label": "arXiv",
@@ -320,30 +344,52 @@
             "label": "Project page",
             "href": "https://mint-sjtu.github.io/MorphAct.io/"
           }
-        ]
+        ],
+        "id": "morphact",
+        "results": "Across 65 RoboCasa365 tasks, an update for one task raised the loss on 22–46 others. On Meta-World, MorphAct improved X-VLA by 7.57, π0 by 16.30 and π0.5 by 15.72 percentage points."
       },
       {
-        "title": "Evo-Depth: A Lightweight Depth-Enhanced Vision-Language-Action Model",
-        "href": "https://arxiv.org/abs/2605.14950",
-        "authors": "Tao Lin\\*, Yuxin Du\\*, **Jiting Liu**\\*, Nuobei Zhu, Yunhe Li, Yuqian Fu, Yinxinyu Chen, Hongyi Cai, Zewei Ye, Bing Cheng, Kai Ye, Yiran Mao, Yilei Zhong, MingKang Dong, Junchi Yan, Gen Li, Bo Zhao",
-        "venue": "NeurIPS 2026",
-        "image": "/research/evo-depth-overview.webp",
-        "imageAlt": "Evo-Depth architecture: implicit depth encoding, spatial enhancement and action prediction.",
-        "summary": "No depth camera needed: implicit depth features from RGB are injected into the vision-language representation with FiLM. Meta-World 84.4% (Evo-1: 80.6%), LIBERO 95.4%, LIBERO-Plus 69.6% (π0-FAST: 53.6%).",
-        "contribution": "Proposed the FiLM-style depth injection; led the model design, implementation and main experiments.",
+        "id": "mirocap",
+        "title": "MiroCap: Multi-view Human Interaction Reconstruction for Robot Loco-Manipulation Learning",
+        "href": "https://hku-cg.github.io/publication/mirocap-2026/",
+        "authors": "Zhouyingcheng Liao\\*, Kaiyang Ji\\*, Boran Wang\\*, **Jiting Liu**\\*, Zhen Yuan, Jun Ma, Yuyang Yang, Ruize Yang, Zijing Yang, Jianwei Feng, Yifan Wu, Huaijin Pi, Taku Komura, Wenjia Wang",
+        "venue": "Tech Report 2026",
+        "image": "/research/mirocap.png",
+        "imageAlt": "MiroCap captures a person moving a cup and transfers the motion to a humanoid, a dexterous hand and a robot arm.",
+        "summary": "MiroCap reconstructs human–object interactions from multiple camera views. I built the pipeline that converts these reconstructions into **training data for dexterous hands and robot arms**.",
         "links": [
           {
-            "label": "arXiv",
-            "href": "https://arxiv.org/abs/2605.14950"
-          },
-          {
-            "label": "Code",
-            "href": "https://github.com/MINT-SJTU/Evo-Depth"
+            "label": "HKU CGVU Lab",
+            "href": "https://hku-cg.github.io/publication/mirocap-2026/"
           }
         ]
       }
     ],
     "otherPubs": [
+      {
+        "title": "LA4VLA: Learning to Act without Seeing via Language-Action Pretraining",
+        "href": "https://arxiv.org/abs/2606.27295",
+        "authors": "Tao Lin, Yuxin Du, Yiran Mao, Zewei Ye, Yilei Zhong, Bing Cheng, Yiming Wang, **Jiting Liu**, Yang Tian, Junchi Yan, Feiran Wu, Zenan Meng, Hu Wei, Yuqian Fu, Gen Li, Bo Zhao",
+        "venue": "ICLR 2027",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2606.27295"
+          }
+        ]
+      },
+      {
+        "title": "Focusable Monocular Depth Estimation",
+        "href": "https://arxiv.org/abs/2605.11756",
+        "authors": "Yuxin Du, Tao Lin, Zile Zhong, Runting Li, Xiyao Chen, **Jiting Liu**, Chenglin Liu, Ying-Cong Chen, Yuqian Fu, Bo Zhao",
+        "venue": "NeurIPS 2026",
+        "links": [
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2605.11756"
+          }
+        ]
+      },
       {
         "title": "Evo-1: Lightweight Vision-Language-Action Model with Preserved Semantic Alignment",
         "href": "https://arxiv.org/abs/2511.04555",
@@ -361,14 +407,14 @@
         ]
       },
       {
-        "title": "Focusable Monocular Depth Estimation",
-        "href": "https://arxiv.org/abs/2605.11756",
-        "authors": "Yuxin Du, Tao Lin, Zile Zhong, Runting Li, Xiyao Chen, **Jiting Liu**, Chenglin Liu, Ying-Cong Chen, Yuqian Fu, Bo Zhao",
-        "venue": "NeurIPS 2026",
+        "title": "Evo-0: Vision-Language-Action Model with Implicit Spatial Understanding",
+        "href": "https://arxiv.org/abs/2507.00416",
+        "authors": "Tao Lin, Gen Li, Yilei Zhong, Yanwen Zou, Yuxin Du, **Jiting Liu**, Encheng Gu, Bo Zhao",
+        "venue": "arXiv 2025",
         "links": [
           {
             "label": "arXiv",
-            "href": "https://arxiv.org/abs/2605.11756"
+            "href": "https://arxiv.org/abs/2507.00416"
           }
         ]
       }
@@ -383,11 +429,20 @@
     "service": [
       {
         "text": "Reviewer, NeurIPS 2026"
-      },
-      {
-        "text": "HKU CDS Summer Research Internship 2026 (certificate)",
-        "href": "/certificates/hku-summer-research-2026.pdf"
       }
-    ]
+    ],
+    "researchNav": "Research",
+    "publicationsNav": "Publications",
+    "roleNote": "Equal contribution on all three works",
+    "currentLabel": "Current",
+    "authorsLabel": "Authors",
+    "resultsLabel": "Results & authors",
+    "robotResults": {
+      "caption": "Real-robot success rate · 20 trials per task",
+      "model": "Model",
+      "orange": "Orange",
+      "tennis": "Tennis ball",
+      "cup": "Cups"
+    }
   }
 }

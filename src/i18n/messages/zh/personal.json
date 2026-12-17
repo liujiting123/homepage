@@ -6,7 +6,7 @@
     "initials": "JL"
   },
   "subtitle": "Jiting Liu",
-  "headline": "具身智能与智能体",
+  "headline": "具身智能与基础模型",
   "welcome": "欢迎访问我的个人主页！",
   "ogImageUrl": "jitingliu.com",
   "bioMarkdown": "我目前是数学专业的大三本科生。\n\n我的长期目标是构建**通用具身智能**，让智能体能够在开放环境中理解目标、解决未见任务，并通过交互持续获得新的能力。我关注支撑这一目标的模型与学习机制，尤其是：\n\n- **通用策略学习**：将语言、视频与机器人经验中的知识转化为跨任务、跨本体的行动能力，减少学习新技能所需的专用示范\n- **记忆与长程推理**：组织和调用交互历史，跟踪任务进展，并结合当前观测与执行反馈完成长程决策\n- **递归自进化**：利用交互反馈改进策略及其学习机制，并让改进后的系统推动下一轮经验获取、评估与更新\n\n我近期的工作 [MorphAct](https://mint-sjtu.github.io/MorphAct.io/) 聚焦机器人学习的可扩展性：不同操作对共享参数的更新需求可能相互冲突，我们探索让策略随交互情境调整参数，以容纳更丰富的环境与交互。我是 MorphAct 与 [Evo-Depth](https://arxiv.org/abs/2605.14950)（NeurIPS 2026）的**共一**，也参与了 [Evo-1](https://arxiv.org/abs/2511.04555)（CVPR 2026）等工作。\n\n我曾在**上海交大** [MINT 实验室](https://mint-sjtu.github.io/)和**港大** [Miro Dynamics–HKU CGVU 联合实验室](https://hku-cg.github.io/mirod-lab/)担任科研助理。",
@@ -47,7 +47,7 @@
     "shortTitle": "2028 硕博申请"
   },
   "homepage": {
-    "researchBio": "我是四川农业大学数学专业的大三本科生，研究具身智能与智能体。",
+    "researchBio": "我是四川农业大学数学专业的大三本科生，研究具身智能与基础模型。",
     "appointments": "我曾在**上海交大** [MINT 实验室](https://mint-sjtu.github.io/)和**港大** [Miro Dynamics–HKU CGVU 联合实验室](https://hku-cg.github.io/mirod-lab/)担任科研助理。\n\n我近期的工作 [MorphAct](https://mint-sjtu.github.io/MorphAct.io/) 聚焦机器人学习的可扩展性：不同操作对共享参数的更新需求可能相互冲突，我们探索让策略随交互情境调整参数，以容纳更丰富的环境与交互。我是 MorphAct 与 [Evo-Depth](https://arxiv.org/abs/2605.14950)（NeurIPS 2026）的**共一**，也参与了 [Evo-1](https://arxiv.org/abs/2511.04555)（CVPR 2026）等工作。",
     "opportunities": "2028 研究型硕士与博士申请",
     "phdFocus": "欢迎相关方向的导师与研究团队联系交流。",

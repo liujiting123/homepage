@@ -1,8 +1,9 @@
+import { ArrowUpRight, ChevronDown, FileText, Mail, Star } from "lucide-react";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 import { CustomReactMarkdown as Md } from "@/components/react-markdown";
-import { getRepositoryStars } from "@/data/research-impact";
+import { getRepositoryStars, researchImpact } from "@/data/research-impact";
 import { siteConfig } from "@/data/site";
 import { routing } from "@/i18n/routing";
 import { generatePersonJsonLd } from "@/lib/jsonld";
@@ -17,49 +18,131 @@ type Publication = {
   href: string;
   authors: string;
   venue: string;
-  image?: string;
-  imageAlt?: string;
-  summary?: string;
-  contribution?: string;
   links: Link[];
 };
-type News = { date: string; text: string };
-type Experience = {
-  company: string;
-  href: string;
-  title: string;
-  dates: string;
-  current?: boolean;
-  lab: string;
-  people: string;
-  text: string;
+type SelectedWork = Publication & {
+  id: string;
+  summary: string;
+  results?: string;
+  image?: string;
+  imageAlt?: string;
 };
-type Education = { school: string; detail: string; dates: string };
-type Service = { text: string; href?: string };
+type Home = typeof import("@/i18n/messages/en/collections.json").home;
+type Experience =
+  (typeof import("@/i18n/messages/en/collections.json").work.items)[number];
 
 function LinkRow({ links }: { links: Link[] }) {
   if (!links.length) return null;
   return (
-    <p className={styles.linkRow}>
+    <div className={styles.linkRow}>
       {links.map((link) => {
         const stars = getRepositoryStars(link.href);
         return (
           <a key={link.href} href={link.href} target="_blank" rel="noreferrer">
-            {link.label}
-            {stars !== undefined ? (
+            <span>{link.label}</span>
+            {stars !== undefined && (
               <span className={styles.stars} title={`${stars} GitHub stars`}>
-                ★ {stars}
+                <Star size={12} aria-label="GitHub stars" />
+                {stars}
               </span>
-            ) : null}
+            )}
           </a>
         );
       })}
-    </p>
+    </div>
   );
 }
 
-function shortName(title: string) {
-  return title.split(":")[0];
+// Evo-Depth, Table 3. Each policy was evaluated 20 times per task.
+const trials = [
+  { id: "orange", baseline: 75, success: 95 },
+  { id: "tennis", baseline: 70, success: 90 },
+  { id: "cup", baseline: 55, success: 85 },
+] as const;
+
+function RealRobotResults({ labels }: { labels: Home["robotResults"] }) {
+  return (
+    <div className={styles.robotBoard} role="region" aria-label={labels.caption}>
+      <div className={styles.robotBoardHead}>
+        <span>{labels.caption}</span>
+        <span className={styles.robotLegend}>
+          <strong>Evo-Depth</strong> vs π0
+        </span>
+      </div>
+      <div className={styles.robotGrid}>
+        {trials.map(({ id, baseline, success }) => (
+          <div key={id} className={styles.robotCell}>
+            <span className={styles.robotTask}>{labels[id]}</span>
+            <div className={styles.robotScore}>
+              <strong>{success}%</strong>
+              <span className={styles.robotBase}>vs {baseline}%</span>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function ResearchEntry({ pub, home }: { pub: SelectedWork; home: Home }) {
+  const [name, subtitle] = pub.title.split(": ");
+  return (
+    <article id={pub.id} className={styles.pub}>
+      <div className={styles.visual}>
+        {pub.image && (
+          <a
+            className={styles.thumb}
+            href={pub.image}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={pub.imageAlt || pub.title}
+          >
+            <Image
+              src={pub.image}
+              alt={pub.imageAlt || pub.title}
+              width={860}
+              height={484}
+              sizes="(max-width: 780px) 92vw, 340px"
+            />
+          </a>
+        )}
+      </div>
+      <div className={styles.pubBody}>
+        <div className={styles.workTitle}>
+          <h3>
+            <a
+              href={pub.href}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={pub.title}
+            >
+              {name}
+            </a>
+          </h3>
+          <span className={styles.venue}>{pub.venue}</span>
+        </div>
+        {subtitle && <p className={styles.subtitle}>{subtitle}</p>}
+        <Md className={styles.summary}>{pub.summary}</Md>
+        {pub.id === "evo-depth" && (
+          <RealRobotResults labels={home.robotResults} />
+        )}
+        <div className={styles.resources}>
+          <LinkRow links={pub.links} />
+          <details className={styles.details}>
+            <summary>
+              <span>{pub.results ? home.resultsLabel : home.authorsLabel}</span>
+              <ChevronDown size={14} aria-hidden="true" />
+            </summary>
+            <div className={styles.more}>
+              {pub.results && <Md className={styles.moreResults}>{pub.results}</Md>}
+              <Md className={styles.authors}>{pub.authors}</Md>
+              <p className={styles.note}>{home.pubNote}</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </article>
+  );
 }
 
 export default async function Page({
@@ -70,79 +153,109 @@ export default async function Page({
   const locale = (await params).locale || routing.defaultLocale;
   const t = await getTranslations({ locale });
   const social = transformSocialData(t.raw("social"));
-  const home = t.raw("home") as {
-    role: string;
-    about: string;
-    seeking: string;
-    email: string;
-    cvLabel: string;
-    cvHref: string;
-    titles: Record<string, string>;
-    pubNote: string;
-    scholarLabel: string;
-    otherPubsTitle: string;
-    contributionLabel: string;
-    currentLabel: string;
-    news: News[];
-    publications: Publication[];
-    otherPubs: Publication[];
-    education: Education[];
-    service: Service[];
-  };
+  const home = t.raw("home") as Home;
+  const { citations } = researchImpact;
   const experience = t.raw("work.items") as Experience[];
 
   return (
     <main id="main-content" className={styles.main}>
       {jsonldScript(await generatePersonJsonLd(locale))}
-
       <section id="about" className={styles.intro} aria-labelledby="name">
-        <div className={styles.introText}>
-          <h1 id="name" className={styles.name}>
-            {t("name.full")}
-            <span className={styles.altName}>{t("subtitle")}</span>
-          </h1>
-          <p className={styles.role}>{home.role}</p>
-          <Md className={styles.about}>{home.about}</Md>
-          <p className={styles.contact}>
-            <a className={styles.mail} href={`mailto:${home.email}`}>
-              {home.email}
-            </a>
-            <a href={home.cvHref} target="_blank" rel="noreferrer">
-              {home.cvLabel}
-            </a>
-            <a href={social.GoogleScholar.url} target="_blank" rel="noreferrer">
-              Google Scholar
-            </a>
-            <a href={social.GitHub.url} target="_blank" rel="noreferrer">
-              GitHub
-            </a>
-            <a
-              href={social.semanticScholar.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              Semantic Scholar
-            </a>
-          </p>
+        <div className={styles.introTop}>
+          <div className={styles.introText}>
+            <h1 id="name" className={styles.name}>
+              {t("name.full")}
+              <span className={styles.altName}>{t("subtitle")}</span>
+            </h1>
+            <p className={styles.interests}>{t("headline")}</p>
+            <div className={styles.about}>
+              <Md>{home.about}</Md>
+              <section id="research-interests" aria-labelledby="interests-heading">
+                <h2 id="interests-heading">{home.interestsLabel}</h2>
+                <p>{home.researchStatement}</p>
+              </section>
+              <Md className={styles.authorship}>{home.authorship}</Md>
+            </div>
+          </div>
+          <div className={styles.portraitWrap}>
+            <Image
+              src={siteConfig.avatarUrl}
+              alt={t("name.full")}
+              width={200}
+              height={200}
+              sizes="(max-width: 700px) 104px, 200px"
+              className={styles.portrait}
+              priority
+            />
+          </div>
         </div>
-        <Image
-          src={siteConfig.avatarUrl}
-          alt={t("name.full")}
-          width={220}
-          height={220}
-          sizes="(max-width: 700px) 112px, 220px"
-          className={styles.portrait}
-          priority
-        />
-        <p className={styles.seeking}>{home.seeking}</p>
+        <div className={styles.contact}>
+          <a className={styles.mail} href={`mailto:${home.email}`}>
+            <Mail size={15} aria-hidden="true" />
+            <span>{home.email}</span>
+          </a>
+          <a className={styles.contactChip} href={home.cvHref} target="_blank" rel="noreferrer">
+            <FileText size={14} aria-hidden="true" />
+            <span>{home.cvLabel}</span>
+          </a>
+          <a
+            className={styles.contactChip}
+            href={social.GoogleScholar.url}
+            title={t("home.citationsAsOf", { date: citations.asOf })}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>{home.scholarLabel}</span>
+            <span className={styles.citationCount}>
+              {t("home.citationCount", { count: citations.count })}
+            </span>
+            <ArrowUpRight size={13} aria-hidden="true" />
+          </a>
+          <a
+            className={styles.contactChip}
+            href={social.GitHub.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>GitHub</span>
+            <ArrowUpRight size={13} aria-hidden="true" />
+          </a>
+          <a
+            className={styles.contactChip}
+            href={social.semanticScholar.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>Semantic Scholar</span>
+            <ArrowUpRight size={13} aria-hidden="true" />
+          </a>
+        </div>
+        <p className={styles.seeking}>
+          <span className={styles.statusDot} aria-hidden="true" />
+          <span>{home.seeking}</span>
+        </p>
+      </section>
+
+      <section id="research" className={styles.section}>
+        <div className={styles.headingRow}>
+          <h2>{home.titles.research}</h2>
+          <span className={styles.headingMeta}>{home.roleNote}</span>
+        </div>
+        <div className={styles.pubs}>
+          {home.publications.map((pub) => (
+            <ResearchEntry key={pub.id} pub={pub} home={home} />
+          ))}
+        </div>
       </section>
 
       <section id="news" className={styles.section}>
-        <h2>{home.titles.news}</h2>
+        <div className={styles.headingRow}>
+          <h2>{home.titles.news}</h2>
+        </div>
         <ul className={styles.news}>
           {home.news.map((item) => (
             <li key={item.text}>
-              <time>{item.date}</time>
+              <time dateTime={item.date.replace(".", "-")}>{item.date}</time>
               <Md>{item.text}</Md>
             </li>
           ))}
@@ -152,93 +265,64 @@ export default async function Page({
       <section id="publications" className={styles.section}>
         <div className={styles.headingRow}>
           <h2>{home.titles.publications}</h2>
-          <p>
-            {home.pubNote}
-            <span aria-hidden="true"> · </span>
-            <a href={social.GoogleScholar.url} target="_blank" rel="noreferrer">
-              {home.scholarLabel}
-            </a>
-          </p>
+          <a
+            className={styles.headingLink}
+            href={social.GoogleScholar.url}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span>{home.scholarLabel}</span>
+            <ArrowUpRight size={14} aria-hidden="true" />
+          </a>
         </div>
-        <div className={styles.pubs}>
-          {home.publications.map((pub) => (
-            <article key={pub.title} className={styles.pub}>
-              <div className={styles.thumb}>
-                {pub.image ? (
-                  <a href={pub.image} target="_blank" rel="noreferrer">
-                    <Image
-                      src={pub.image}
-                      alt={pub.imageAlt || pub.title}
-                      fill
-                      sizes="(max-width: 700px) 100vw, 300px"
-                    />
-                  </a>
-                ) : (
-                  <span className={styles.thumbName}>
-                    {shortName(pub.title)}
-                  </span>
-                )}
-              </div>
-              <div className={styles.pubBody}>
-                <h3>
-                  {pub.href ? (
-                    <a href={pub.href} target="_blank" rel="noreferrer">
-                      {pub.title}
-                    </a>
-                  ) : (
-                    pub.title
-                  )}
-                </h3>
-                <Md className={styles.authors}>{pub.authors}</Md>
-                <p className={styles.venue}>{pub.venue}</p>
-                {pub.summary ? (
-                  <p className={styles.summary}>{pub.summary}</p>
-                ) : null}
-                {pub.contribution ? (
-                  <p className={styles.summary}>
-                    <strong>{home.contributionLabel}</strong>
-                    {pub.contribution}
-                  </p>
-                ) : null}
-                <LinkRow links={pub.links} />
-              </div>
-            </article>
-          ))}
-        </div>
-
-        <h3 className={styles.subheading}>{home.otherPubsTitle}</h3>
         <ul className={styles.otherPubs}>
-          {home.otherPubs.map((pub) => (
-            <li key={pub.title}>
-              <a
-                className={styles.otherTitle}
-                href={pub.href}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {pub.title}
-              </a>
-              <Md className={styles.authors}>{pub.authors}</Md>
-              <div className={styles.otherMeta}>
-                <span className={styles.venue}>{pub.venue}</span>
-                <LinkRow links={pub.links} />
-              </div>
-            </li>
-          ))}
+          {home.otherPubs.map((pub) => {
+            const isPreprint = pub.venue.toLowerCase().startsWith("arxiv");
+            return (
+              <li key={pub.title}>
+                <div>
+                  <span
+                    className={`${styles.venue} ${isPreprint ? styles.venueMuted : ""}`}
+                  >
+                    {pub.venue}
+                  </span>
+                </div>
+                <div>
+                  <a
+                    className={styles.otherTitle}
+                    href={pub.href}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    {pub.title}
+                  </a>
+                  <Md className={styles.authors}>{pub.authors}</Md>
+                  <div className={styles.otherLinks}>
+                    <LinkRow links={pub.links} />
+                  </div>
+                </div>
+              </li>
+            );
+          })}
         </ul>
       </section>
 
       <section id="experience" className={styles.section}>
-        <h2>{home.titles.experience}</h2>
+        <div className={styles.headingRow}>
+          <h2>{home.titles.experience}</h2>
+        </div>
         <ol className={styles.experience}>
           {experience.map((item) => (
             <li key={item.company}>
-              <p className={styles.dates}>
-                {item.dates}
+              <div className={styles.datesCol}>
+                <p className={styles.dates}>{item.dates}</p>
                 {item.current ? (
-                  <span className={styles.current}>{home.currentLabel}</span>
+                  <span className={styles.currentBadge}>
+                    <span className={styles.currentDot} aria-hidden="true" />
+                    {home.currentLabel}
+                  </span>
                 ) : null}
-              </p>
+              </div>
               <div>
                 <h3>{item.company}</h3>
                 <Md className={styles.lab}>
@@ -258,28 +342,24 @@ export default async function Page({
 
       <section className={`${styles.section} ${styles.closing}`}>
         <div id="education">
-          <h2>{home.titles.education}</h2>
+          <div className={styles.headingRow}>
+            <h2>{home.titles.education}</h2>
+          </div>
           {home.education.map((item) => (
             <div key={item.school} className={styles.closingItem}>
               <h3>{item.school}</h3>
-              <p>{item.detail}</p>
+              <p className={styles.closingDetail}>{item.detail}</p>
               <p className={styles.muted}>{item.dates}</p>
             </div>
           ))}
         </div>
         <div id="service">
-          <h2>{home.titles.service}</h2>
+          <div className={styles.headingRow}>
+            <h2>{home.titles.service}</h2>
+          </div>
           <ul className={styles.serviceList}>
             {home.service.map((item) => (
-              <li key={item.text}>
-                {item.href ? (
-                  <a href={item.href} target="_blank" rel="noreferrer">
-                    {item.text}
-                  </a>
-                ) : (
-                  item.text
-                )}
-              </li>
+              <li key={item.text}>{item.text}</li>
             ))}
           </ul>
         </div>

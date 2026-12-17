@@ -5,7 +5,7 @@ export const DATA = {
   url: siteConfig.url,
   lastUpdated: siteConfig.lastUpdated,
   name: "Jiting Liu",
-  description: "Robot Learning & Embodied AI",
+  description: "Embodied AI and Foundation Models",
   chinese: {
     name: "刘纪霆",
   },

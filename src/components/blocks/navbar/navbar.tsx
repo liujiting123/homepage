@@ -15,8 +15,9 @@ export default function Navbar() {
   const home = locale === "zh" ? "/zh" : "/";
   const [menuOpen, setMenuOpen] = useState(false);
   const sections = [
+    ["research", t("home.researchNav")],
     ["news", t("home.titles.news")],
-    ["publications", t("home.titles.publications")],
+    ["publications", t("home.publicationsNav")],
     ["experience", t("home.titles.experience")],
   ];
   return (

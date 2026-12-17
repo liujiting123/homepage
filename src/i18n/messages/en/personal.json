@@ -6,7 +6,7 @@
     "initials": "JL"
   },
   "subtitle": "刘纪霆",
-  "headline": "Embodied Intelligence & Agents",
+  "headline": "Embodied AI & Foundation Models",
   "welcome": "Welcome to my homepage!",
   "ogImageUrl": "jitingliu.com",
   "bioMarkdown": "I am a third-year undergraduate student in mathematics.\n\nMy long-term goal is to build **general-purpose embodied intelligence**: agents that can understand goals, solve unseen tasks in open environments, and continually acquire new capabilities through interaction. I focus on the models and learning mechanisms that support this goal, especially:\n\n- **General-purpose policy learning**: Translating knowledge from language, video, and robotic experience into action capabilities that transfer across tasks and embodiments, reducing the task-specific demonstrations needed to learn new skills.\n- **Memory and long-horizon reasoning**: Organizing and using interaction histories to track task progress and support long-horizon decisions informed by current observations and execution feedback.\n- **Recursive self-improvement**: Using interaction feedback to improve policies and their learning mechanisms, with each improved system driving the next cycle of experience acquisition, evaluation, and updating.\n\nMy recent work, [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), addresses a challenge in scaling robot learning: diverse interactions can impose competing demands on shared parameters. We explore policies whose parameters adapt to the interaction context to accommodate this diversity. I am a **co-first author** of MorphAct and [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), and a co-author of [Evo-1](https://arxiv.org/abs/2511.04555) (CVPR 2026).\n\nI was a Research Assistant at the [MINT Lab](https://mint-sjtu.github.io/) at **SJTU** and the [Miro Dynamics–HKU CGVU Joint Lab](https://hku-cg.github.io/mirod-lab/) at **HKU**.",
@@ -50,7 +50,7 @@
     "shortTitle": "Applying for 2028"
   },
   "homepage": {
-    "researchBio": "I am a third-year mathematics undergraduate at Sichuan Agricultural University, working on embodied AI and agents.",
+    "researchBio": "I am a third-year mathematics undergraduate at Sichuan Agricultural University, working on embodied AI and foundation models.",
     "appointments": "I was a Research Assistant at the [MINT Lab](https://mint-sjtu.github.io/) at **SJTU** and the [Miro Dynamics–HKU CGVU Joint Lab](https://hku-cg.github.io/mirod-lab/) at **HKU**.\n\nMy recent work, [MorphAct](https://mint-sjtu.github.io/MorphAct.io/), addresses a challenge in scaling robot learning: diverse interactions can impose competing demands on shared parameters. We explore policies whose parameters adapt to the interaction context to accommodate this diversity. I am a **co-first author** of MorphAct and [Evo-Depth](https://arxiv.org/abs/2605.14950) (NeurIPS 2026), and a co-author of [Evo-1](https://arxiv.org/abs/2511.04555) (CVPR 2026).",
     "opportunities": "2028 Research Master's & PhD Opportunities",
     "phdFocus": "Happy to connect with prospective advisors and research teams.",
